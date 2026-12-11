@@ -26,7 +26,7 @@ Deploy the whole repo to Render/Railway/a VPS with build command `npm install &&
 
 ## Structure
 ```
-package.json   .env   (one for everything)
+package.json   .env   (one for everything: one install, one command)
 server/        Express + MongoDB API
 client/        React (Vite) frontend
 ```
