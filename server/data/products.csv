@@ -1,0 +1,10 @@
+name,category,price,unit,description,imageUrl,featured,inStock,active
+Gel Pen Set,Writing,80,pack of 10,Smooth-flow gel pens in assorted colours.,,yes,yes,yes
+HB Pencils,Writing,50,pack of 10,"Dark, smooth HB pencils for school and sketching.",,no,yes,yes
+Highlighters,Writing,100,pack of 4,Bright chisel-tip highlighters for notes and revision.,,no,no,yes
+A4 Ruled Notebook,Notebooks,60,172 pages,Hard-bound ruled notebook for school and office.,,yes,yes,yes
+Spiral Notebook,Notebooks,95,200 pages,Spiral-bound notebook that lies flat for easy writing.,,no,yes,yes
+Water Colour Set,Art & Craft,120,12 shades,"Vibrant, easy-blend colours with a free brush.",,yes,yes,yes
+Sketch Pens,Art & Craft,90,set of 24,Fine-tip washable sketch pens for drawing and colouring.,,no,yes,yes
+Stapler with Pins,Office,110,each,Sturdy desk stapler supplied with a box of pins.,,no,yes,yes
+File Folder,Office,35,each,Durable document folder to keep papers neat.,,no,yes,yes
